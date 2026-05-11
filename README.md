@@ -4,8 +4,6 @@
 
 AniVault is a web app for tracking your anime and manga progress — think MyAnimeList or AniList, but with a UI that actually feels modern. Built with React, Tailwind CSS, and way too much coffee.
 
-![screenshot](https://i.imgur.com/placeholder.png)
-
 ## What it does
 
 - **Track your library** — Mark shows as Watching, Completed, On Hold, Dropped, or Plan to Watch
@@ -19,14 +17,14 @@ AniVault is a web app for tracking your anime and manga progress — think MyAni
 
 ## Tech stack
 
-| Layer | Tech |
-|-------|------|
-| Framework | React 19 + TypeScript |
-| Styling | Tailwind CSS v4 |
-| Animations | Framer Motion |
-| Icons | Lucide React |
-| Charts | Recharts (ready to use) |
-| Bundler | Vite |
+| Layer      | Tech                    |
+| ---------- | ----------------------- |
+| Framework  | React 19 + TypeScript   |
+| Styling    | Tailwind CSS v4         |
+| Animations | Framer Motion           |
+| Icons      | Lucide React            |
+| Charts     | Recharts (ready to use) |
+| Bundler    | Vite                    |
 
 ## Running locally
 
@@ -53,11 +51,11 @@ The `dist/` folder will contain the static files you can deploy anywhere (Vercel
 
 ## Keyboard shortcuts
 
-| Key | Action |
-|-----|--------|
-| `/` | Focus search bar |
-| `Esc` | Close detail modal |
-| `↑ ↑ ↓ ↓ ← → ← → B A` | Try it |
+| Key                   | Action             |
+| --------------------- | ------------------ |
+| `/`                   | Focus search bar   |
+| `Esc`                 | Close detail modal |
+| `↑ ↑ ↓ ↓ ← → ← → B A` | Try it             |
 
 ## Data
 
@@ -99,5 +97,6 @@ MIT — do whatever you want with it. Just don't sell it as an official product,
 
 ---
 
-*Built with React, Tailwind, Framer Motion, and an unhealthy amount of anime consumption.*
+_Built with React, Tailwind, Framer Motion, and an unhealthy amount of anime consumption._
+
 # Anime-Tracker
